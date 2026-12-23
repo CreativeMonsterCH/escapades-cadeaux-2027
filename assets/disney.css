@@ -1,0 +1,68 @@
+html { scroll-behavior: auto; }
+.disney { --paper: #fcf8f0; --ink: #30243b; --line: #dfd4d7; --accent: #584166; }
+.disney .wrap { width: min(1060px, 100% - 68px); }
+.trip-masthead { padding-top: clamp(38px, 6vw, 75px); }
+.trip-heading {
+  display: grid; grid-template-columns: 1.15fr .85fr; align-items: end;
+  gap: 24px 52px; margin-bottom: 26px;
+}
+.trip-heading .eyebrow { margin-bottom: 11px; }
+.trip-heading h1 { font-size: clamp(3.2rem, 8.3vw, 6.65rem); }
+.trip-heading h1 em { display: block; }
+.trip-summary { padding: 0 0 4px; }
+.trip-summary p { margin: 0 0 13px; max-width: 33ch; }
+.trip-summary .trip-date { font-weight: 700; margin-bottom: 5px; }
+.trip-cover img {
+  display: block; width: 100%; height: auto; aspect-ratio: 2.15;
+  object-fit: cover; object-position: 50% 54%; border-radius: 9px;
+}
+.trip-caption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin: 8px 0 0; }
+.photo-credit { color: #635468; font-size: .82rem; }
+.trip-lodging, .trip-plan, .trip-parks { padding: 33px 0 36px; border-top: 1px solid var(--line); }
+.trip-lodging { margin-top: 37px; }
+.trip-lodging .lodging-intro { max-width: 63ch; margin: 11px 0 17px; }
+.lodging-photos {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px;
+  margin: 0 0 14px; padding: 0; list-style: none;
+}
+.lodging-photos a {
+  display: flex; align-items: center; min-height: 50px; height: 100%; padding: 9px 12px;
+  border: 1px solid var(--line); border-radius: 6px; background: #fffaf4; font-weight: 650;
+}
+.lodging-links { display: flex; flex-wrap: wrap; gap: 4px 17px; margin: 0; }
+.lodging-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.trip-plan ol { padding: 0; list-style: none; margin: 17px 0 0; }
+.trip-plan .step { grid-template-columns: minmax(125px,.22fr) 1fr; padding: 13px 0; }
+.trip-plan .step p { margin-top: 4px; }
+.trip-plan .step h3 { font-size: clamp(1.35rem, 2vw, 1.65rem); }
+.trip-parks > p { margin: 10px 0 20px; max-width: 68ch; }
+.trip-parks .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.park-guide {
+  display: flex; flex-direction: column; border: 1px solid var(--line);
+  border-radius: 9px; overflow: hidden; background: #fffaf4;
+}
+.park-guide figure img { display: block; width: 100%; aspect-ratio: 1.68; object-fit: cover; }
+.park-guide figure img.train-photo { object-position: 30% 47%; }
+.park-guide figcaption {
+  padding: 7px 17px; background: #f3ebeb; color: #55455b; font-size: .82rem;
+}
+.park-guide-body { padding: 17px 19px 18px; }
+.park-guide-body .park-day { font-weight: 700; font-size: .9rem; margin: 0 0 6px; }
+.park-guide-body h3 { font-size: clamp(1.9rem, 3.3vw, 2.65rem); }
+.park-guide-body ul { margin: 12px 0; padding-left: 19px; }
+.park-guide-body li { margin: 5px 0; }
+.park-guide-body p:last-child { margin: 9px 0 0; }
+.trip-parks .park-note { margin: 17px 0 0; }
+.trip-links { display: flex; gap: 8px 22px; flex-wrap: wrap; margin: 0; padding: 19px 0 32px; list-style: none; border-top: 1px solid var(--line); }
+.trip-links a { display: inline-flex; align-items: center; min-height: 40px; }
+@media (max-width: 759px) {
+  .disney .wrap { width: calc(100% - 36px); }
+  .trip-heading { display: block; margin-bottom: 19px; }
+  .trip-summary { margin-top: 14px; }
+  .trip-cover img { aspect-ratio: 1.44; }
+  .trip-lodging { margin-top: 27px; }
+  .trip-lodging, .trip-plan, .trip-parks { padding: 27px 0 29px; }
+  .lodging-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trip-plan .step, .trip-parks .guide-grid { grid-template-columns: 1fr; }
+  .trip-plan .step { gap: 3px; }
+}
