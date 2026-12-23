@@ -1,0 +1,69 @@
+.road-trip, .parks {
+  padding: 42px 0 48px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 14px;
+}
+.road-trip > p, .parks > p { margin: 10px 0 23px; max-width: 68ch; }
+.route-card {
+  max-width: 900px;
+  margin: 0;
+  border: 1px solid #cfc3bc;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fffbf5;
+}
+.route-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #f7f0e4;
+}
+.map-region, .map-city, .map-stop, .map-arrival {
+  font-family: "Avenir Next", Avenir, system-ui, sans-serif;
+}
+.map-region { fill: #7b756b; font-size: 19px; font-weight: 650; letter-spacing: 3.8px; }
+.map-city { fill: #685d5c; font-size: 17px; }
+.map-city circle { fill: #908077; }
+.map-stop, .map-arrival { fill: #3c3040; font-size: 22px; font-weight: 700; }
+.map-stop text, .map-arrival text { stroke: #f7f0e4; stroke-width: 4px; stroke-linejoin: round; paint-order: stroke fill; }
+.map-stop circle { fill: #514061; stroke: #f7f0e4; stroke-width: 2px; }
+.map-arrival circle:first-child { fill: #584166; stroke: #f7f0e4; stroke-width: 2px; }
+.map-route, #route-progress { fill: none; stroke: #735d82; stroke-width: 4px; stroke-linecap: round; stroke-linejoin: round; }
+#route-progress { stroke: #b44e42; stroke-width: 5px; }
+#route-progress[hidden], #route-play[hidden] { display: none; }
+.route-controls {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 9px 18px; border-top: 1px solid #dfd3c8; padding: 12px 17px;
+}
+.route-controls button { cursor: pointer; font-family: inherit; }
+.route-controls button:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.route-controls p { margin: 0; color: #59495c; font-size: .94rem; }
+.route-credit { margin: 9px 0 0; color: #59495c; font-size: .84rem; }
+.parks-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.park {
+  border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  background: #fffaf3; scroll-margin-top: 14px;
+}
+.park-head { display: grid; align-content: center; min-height: 130px; padding: 21px 23px; background: #f0e6ee; }
+.park-head .eyebrow { margin: 0 0 7px; }
+.park--pixar .park-head { background: #e4edea; color: #254641; }
+.park-body { padding: 18px 23px 22px; }
+.park-body h4 { margin: 0; font-size: 1rem; }
+.rides { list-style: none; padding: 0; margin: 4px 0 16px; }
+.rides li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.rides a { font-weight: 700; }
+.rides span { display: block; font-size: .95rem; }
+.park-extra { margin: 0 0 10px; }
+.park-extra:last-child { margin-bottom: 0; }
+.park-note { margin: 18px 0 0; border-left: 3px solid var(--line); max-width: 72ch; padding: 0 0 0 12px; }
+@media (max-width: 700px) {
+  .road-trip, .parks { padding: 31px 0 36px; }
+  .parks-grid { grid-template-columns: 1fr; }
+  .park-head { min-height: auto; }
+  .map-city:not(:first-child) { display: none; }
+  .map-stop, .map-arrival { font-size: 26px; }
+  .map-region { font-size: 23px; }
+  .map-route { stroke-width: 5px; }
+  #route-progress { stroke-width: 6px; }
+  .route-controls { justify-content: start; }
+}
